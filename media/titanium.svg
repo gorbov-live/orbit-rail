@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 624" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="space" x1="0" x2="1" y1=".1" y2=".65">
+      <stop stop-color="#161615"/><stop offset=".34" stop-color="#292929"/><stop offset=".64" stop-color="#080808"/><stop offset="1" stop-color="#141413"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".26" x2=".68" y1=".19" y2=".78">
+      <stop stop-color="#1b1b1b"/><stop offset=".29" stop-color="#151515"/><stop offset=".48" stop-color="#72706c"/><stop offset=".52" stop-color="#bbb9b6"/><stop offset=".59" stop-color="#505051"/><stop offset=".79" stop-color="#181818"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <linearGradient id="silver" x1=".15" x2=".87" y1=".76" y2=".2">
+      <stop stop-color="#211f20"/><stop offset=".19" stop-color="#cccac6"/><stop offset=".32" stop-color="#484748"/><stop offset=".41" stop-color="#131313"/><stop offset=".62" stop-color="#767471"/><stop offset=".83" stop-color="#e4e3df"/><stop offset="1" stop-color="#4f4e4c"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" x2="1" y1=".5" y2=".48">
+      <stop stop-color="#5a5959"/><stop offset=".28" stop-color="#3c3a38"/><stop offset=".41" stop-color="#f0eeec"/><stop offset=".74" stop-color="#8d8a87"/><stop offset="1" stop-color="#151413"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" x2="1">
+      <stop offset=".45" stop-color="#111" stop-opacity="0"/><stop offset="1" stop-color="#070706" stop-opacity=".85"/>
+    </linearGradient>
+    <filter id="stretch" x="-35%" y="-85%" width="180%" height="270%"><feGaussianBlur stdDeviation="23"/></filter>
+    <filter id="halo" x="-35%" y="-85%" width="180%" height="270%"><feGaussianBlur stdDeviation="5"/></filter>
+    <path id="arc" d="M-39 698C627 515 494 13 863 -94"/>
+    <path id="lower" d="M-91 554C196 637 473 307 830 348"/>
+    <path id="upper" d="M-201 539C196 119 302 427 612 -73"/>
+  </defs>
+  <rect width="760" height="624" fill="url(#space)"/>
+  <use href="#upper" stroke="url(#glass)" stroke-width="254" opacity=".8" filter="url(#stretch)"/>
+  <use href="#upper" stroke="url(#light)" stroke-width="26" opacity=".4" filter="url(#halo)"/>
+  <use href="#upper" stroke="url(#light)" stroke-width="3" opacity=".7"/>
+  <use href="#upper" transform="translate(-60 -20)" stroke="url(#silver)" stroke-width="38" opacity=".27" filter="url(#stretch)"/>
+  <path d="M-119 636C334 372 215 679 626 -87L845 -55V692H-80Z" fill="#121211" opacity=".84" filter="url(#stretch)"/>
+  <use href="#arc" stroke="url(#silver)" stroke-width="123" filter="url(#stretch)" opacity=".51"/>
+  <use href="#arc" stroke="url(#light)" stroke-width="49" filter="url(#halo)" opacity=".43"/>
+  <use href="#arc" stroke="url(#silver)" stroke-width="13" filter="url(#halo)"/>
+  <use href="#arc" stroke="url(#light)" stroke-width="2.3"/>
+  <use href="#arc" stroke="url(#silver)" transform="translate(-2 -2)" stroke-width="1.1"/>
+  <use href="#arc" stroke="url(#silver)" transform="translate(24 9)" stroke-width="5" filter="url(#halo)"/>
+  <use href="#lower" transform="translate(0 56)" stroke="#0a0909" filter="url(#stretch)" stroke-width="83"/>
+  <use href="#lower" transform="translate(0 -29)" stroke="url(#light)" filter="url(#stretch)" stroke-width="109" opacity=".4"/>
+  <use href="#lower" stroke="url(#light)" filter="url(#halo)" stroke-width="15"/>
+  <use href="#lower" stroke="url(#light)" stroke-width="4"/>
+  <use href="#lower" transform="translate(0 -14)" stroke="url(#light)" stroke-width="1.4"/>
+  <rect width="760" height="624" fill="url(#night)"/>
+</svg>
