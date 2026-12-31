@@ -1,6 +1,8 @@
 [Русский](README.md) · **English** · [Try the interactive demo](https://gorbov-live.github.io/orbit-rail/en/)
 
-[![ORBIT RAIL for Mac. More room in your menu bar. Try the demo](media/cover-en.png)](https://gorbov-live.github.io/orbit-rail/en/)
+[![ORBIT RAIL for Mac. More room in your menu bar. Try the demo](media/cover-en.png)](https://gorbov-live.github.io/orbit-rail/en/#video)
+
+**[Watch the 30-second film](https://gorbov-live.github.io/orbit-rail/en/#video)** · [MP4 · 16∶9](https://gorbov-live.github.io/orbit-rail/en/media/ORBIT-RAIL-16x9.mp4) · [MP4 · 9∶16](https://gorbov-live.github.io/orbit-rail/en/media/ORBIT-RAIL-9x16.mp4)
 
 ## ORBIT RAIL for Mac
 

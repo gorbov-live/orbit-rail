@@ -37,9 +37,9 @@
     <p class="lead">ORBIT RAIL собирает значки приложений у края экрана. Наведите курсор на значок, чтобы увидеть нагрузку, или нажмите, чтобы открыть меню.</p>
     <div class="actions">
       <a class="primary" href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.18.0/ORBIT-RAIL-0.18.0-arm64.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>Скачать для Mac</a>
-      <a class="minor" href="#install">Как установить</a>
+      <a class="watch" href="media/ORBIT-RAIL-16x9.mp4" data-media="media/" aria-haspopup="dialog" aria-controls="film"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><circle cx="12" cy="12" r="10.6" stroke="currentColor" stroke-width="1.6"/><path d="M9.3 7.8v8.4l7.2-4.2z" fill="currentColor"/></svg>Смотреть ролик <span>0:30</span></a>
     </div>
-    <p class="system"><a href="https://github.com/gorbov-live/orbit-rail/releases/tag/v0.18.0">0.18.0</a> macOS 26+ · Apple Silicon<br>Интерфейс на русском языке</p>
+    <p class="system"><a href="https://github.com/gorbov-live/orbit-rail/releases/tag/v0.18.0">0.18.0</a> macOS 26+ · Apple Silicon<br>Интерфейс на русском языке · <a class="minor" href="#install">Как установить</a></p>
   </div>
   <figure>
     <div class="lid"><div class="glass"><div class="desktop">
@@ -108,5 +108,21 @@
 </section>
 </main>
 <footer class="wrap"><span>ORBIT RAIL</span><a href="https://github.com/gorbov-live/orbit-rail/issues">Сообщить о проблеме</a></footer>
+<dialog id="film" aria-labelledby="film-title">
+  <div class="film-head">
+    <h2 id="film-title">ORBIT RAIL в работе</h2>
+    <button class="dismiss" type="button" aria-label="Закрыть видео" autofocus><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="film-body">
+    <video controls playsinline preload="none" aria-label="Демонстрация ORBIT RAIL, 30 секунд">
+      <track kind="subtitles" srclang="ru" label="Русский" src="media/ru.vtt">
+      <track kind="subtitles" srclang="en" label="English" src="media/en.vtt">
+    </video>
+    <button type="button" class="start-film" aria-label="Воспроизвести ролик" hidden><svg width="26" height="26" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4c0-1 .9-1.6 1.8-1.05l13.1 8.12a1.1 1.1 0 0 1 0 1.86L7.8 21.05C6.9 21.6 6 21 6 20z"/></svg></button>
+  </div>
+  <p class="film-error" role="status" hidden>Видео не загрузилось. <a href="media/ORBIT-RAIL-16x9.mp4">Открыть MP4</a></p>
+  <nav class="chapters" aria-label="Эпизоды ролика"><button type="button" data-jump="0">С начала</button><button type="button" data-jump="10">Меню</button><button type="button" data-jump="13.9">Нагрузка</button><button type="button" data-jump="20">Перенос</button></nav>
+  <div class="film-links"><span>Демонстрация 0.17</span><a href="media/ru.vtt" download>Субтитры</a><a href="media/ORBIT-RAIL-16x9.mp4" download>MP4</a></div>
+</dialog>
 </body>
 </html>
