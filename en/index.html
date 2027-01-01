@@ -36,10 +36,10 @@
     <h1>More room in<br>your menu bar.</h1>
     <p class="lead">ORBIT RAIL puts app icons at the edge of your screen. Hover over an icon to check CPU, memory and network use, or click to open its menu.</p>
     <div class="actions">
-      <a class="primary" href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.18.0/ORBIT-RAIL-0.18.0-arm64.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>Download for Mac</a>
+      <a class="primary" href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.24.0/ORBIT-RAIL-0.24.0-arm64.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>Download for Mac</a>
       <a class="watch" href="../media/ORBIT-RAIL-16x9.mp4" data-media="../media/" aria-haspopup="dialog" aria-controls="film"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><circle cx="12" cy="12" r="10.6" stroke="currentColor" stroke-width="1.6"/><path d="M9.3 7.8v8.4l7.2-4.2z" fill="currentColor"/></svg>Watch film <span>0:30</span></a>
     </div>
-    <p class="system"><a href="https://github.com/gorbov-live/orbit-rail/releases/tag/v0.18.0">0.18.0</a> macOS 26+ · Apple Silicon<br>App interface in Russian · <a class="minor" href="#install">How to install</a></p>
+    <p class="system"><a href="https://github.com/gorbov-live/orbit-rail/releases/tag/v0.24.0">0.24.0</a> macOS 26+ · Apple Silicon<br>App interface in Russian · <a class="minor" href="#install">How to install</a></p>
   </div>
   <figure>
     <div class="lid"><div class="glass"><div class="desktop">
@@ -76,35 +76,37 @@
   <div>
     <h2>Getting started</h2>
     <nav class="downloads" aria-label="Downloads">
-      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.18.0/ORBIT-RAIL-0.18.0-arm64.dmg">DMG</a>
-      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.18.0/ORBIT-RAIL-0.18.0-arm64.zip">ZIP</a>
-      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.18.0/ORBIT-RAIL-0.18.0-SHA256.txt">SHA-256</a>
+      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.24.0/ORBIT-RAIL-0.24.0-arm64.dmg">DMG</a>
+      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.24.0/ORBIT-RAIL-0.24.0-arm64.zip">ZIP</a>
+      <a href="https://github.com/gorbov-live/orbit-rail/releases/download/v0.24.0/ORBIT-RAIL-0.24.0-SHA256.txt">SHA-256</a>
     </nav>
   </div>
   <ol>
    <li>
     <h3>Move ORBIT RAIL to Applications</h3>
-    <p>Open the DMG or unpack the ZIP and copy the app to Applications. This build was tested on macOS 27.</p>
+    <p>Quit any running copy via “…” → “Завершить ORBIT RAIL”. Open the DMG or unpack the ZIP and copy the app to Applications. This build was tested on macOS 27.</p>
     <p>This build is ad hoc signed and has not been notarized by Apple. Only open it if you trust the source. <a href="https://support.apple.com/guide/mac-help/mh40616/mac">Apple’s guidance</a></p>
    </li>
    <li>
     <h3>Allow access to app menus</h3>
-    <p>Launch ORBIT RAIL and move the pointer to the right edge. Click “!” or “…” and choose “Открыть настройки Универсального доступа…” to open Accessibility settings. Allow access for ORBIT RAIL, then choose “Обновить список” in the panel to refresh the list.</p>
+    <p>On first launch, click “Открыть настройки macOS…”. Allow ORBIT RAIL under Accessibility. Return to the app and click “Обновить” to refresh.</p>
+    <p>After an update, open “…” → “Пошаговая настройка…”. If access is still unavailable with the switch on, remove the old Accessibility entry and add the installed copy again.</p>
    </li>
    <li>
     <h3>Choose which icons to hide</h3>
-    <p>With one display, open “…” and choose “Настроить скрытие значков…”, then “Показать разделитель”. Hold <kbd>⌘ Command</kbd> and drag the double chevron in the menu bar just to the right of the group you want to hide. Keep system icons to its right. Click the divider to hide icons on its left.</p>
-    <p>To undo this, choose “Вернуть значки в строку меню” under “…”.</p>
+    <p>With one display, click “Показать разделитель”. Hold <kbd>⌘ Command</kbd> and drag the divider just to the right of the group you want to hide. Keep the clock and Wi-Fi to its right. Click “Скрыть группу слева”, then “Готово”. When upgrading from 0.18.0, confirm your group again.</p>
+    <p>Choose “Оставить всё сверху” to keep all icons visible. To turn hiding off later, choose “…” → “Отключить скрытие”.</p>
    </li>
   </ol>
  </div>
 </section>
 <section class="wrap faq">
   <h2>Using the panel</h2>
-  <details><summary>Where are the other icons?</summary><p>The panel shows up to seven apps at once. Hover over the first or last icon to scroll. Move closer to the edge to speed up. Adjust speed and sensitivity in the “…” menu.</p></details>
+  <details><summary>Where are the other icons?</summary><p>The panel shows up to seven apps at once. Hover over the first or last icon to scroll. Move closer to the edge to speed up. To highlight a specific icon, open “…” → “Все значки…”, choose an app and click “На панели”.</p></details>
   <details><summary>How do I move the panel?</summary><p>Drag the “…” button or the tab of the hidden panel. Release it to snap to the nearest screen edge. The panel remembers its position after you quit.</p></details>
-  <details><summary>Which app is using the network?</summary><p>Click “…” and choose “Сеть” for network activity. A white dot marks the busiest app with available data. Hover over “…” to compare transfer rates. A dash means no reading is available.</p></details>
-  <details><summary>Why are some menu commands missing?</summary><p>ORBIT RAIL shows commands that an app exposes through Accessibility. Some apps only build their menu when you click the original icon. Restore the menu bar icons to reach those commands.</p></details>
+  <details><summary>Which app is using the network?</summary><p>Choose “…” → “Сводка нагрузки…” and select “Сеть”. The list ranks apps by combined upload and download speed. A dash means no reading is available. If the activity window is missing from the menu, turn off “Только значки”.</p></details>
+  <details><summary>What happens when I connect a monitor?</summary><p>Icons return to the menu bar. When only one display remains, ORBIT RAIL hides your group again if the display and divider position still match. Otherwise the icons stay visible until you confirm the group.</p></details>
+  <details><summary>Why are some menu commands missing?</summary><p>ORBIT RAIL shows commands that an app exposes through Accessibility. If an icon opens a separate panel, <kbd>⌥ Option</kbd>-click it to see the available commands. To reach the original icon, choose “…” → “Временно показать значки сверху”.</p></details>
 </section>
 </main>
 <footer class="wrap"><span>ORBIT RAIL</span><a href="https://github.com/gorbov-live/orbit-rail/issues">Report an issue</a></footer>
